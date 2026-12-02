@@ -1,0 +1,5 @@
+p,q,dataset,task,seeds,num_walks,epochs,hs,negative,sampler,validation_splits_per_embedding_seed,micro_f1_mean_over_splits_mean_across_seeds,micro_f1_mean_over_splits_std_across_seeds,macro_f1_mean_over_splits_mean_across_seeds,macro_f1_mean_over_splits_std_across_seeds
+0.25,0.25,lastfm_asia,node_classification,1,2,1,0,5,rejection_v2,1,0.20225603357817418,0.0,0.027887991069851657,0.0
+0.25,1.0,lastfm_asia,node_classification,1,2,1,0,5,rejection_v2,1,0.19779643231899266,0.0,0.023856264240644978,0.0
+1.0,0.25,lastfm_asia,node_classification,1,2,1,0,5,rejection_v2,1,0.19648478488982163,0.0,0.025545333108707213,0.0
+1.0,1.0,lastfm_asia,node_classification,1,2,1,0,5,standardwalk_v1,1,0.20383001049317942,0.0,0.027670181173040334,0.0

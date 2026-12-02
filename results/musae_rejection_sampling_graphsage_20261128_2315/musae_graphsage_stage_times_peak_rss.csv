@@ -1,0 +1,152 @@
+dataset,model,sampler,num_walks,epochs,stage,wall_seconds,peak_rss_gb
+lastfm_asia,dataset_loader,n/a,0,0,cache_only_graph_load,0.078,0.173
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=1.0 embedding_seed=0 alias_node_preprocessing,0.064,0.177
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=1.0 embedding_seed=0 walk_generation,5.04,0.623
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=1.0 embedding_seed=0 word2vec_training,7.449,0.632
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=1.0 embedding_seed=0 validation_split_seed71_ratio0.8,0.439,0.536
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=4.0 embedding_seed=0 alias_node_preprocessing,0.076,0.519
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=4.0 embedding_seed=0 walk_generation,9.627,0.653
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=4.0 embedding_seed=0 word2vec_training,7.38,0.662
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=4.0 embedding_seed=0 validation_split_seed71_ratio0.8,0.388,0.561
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=1.0 embedding_seed=0 alias_node_preprocessing,0.061,0.544
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=1.0 embedding_seed=0 walk_generation,6.74,0.666
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=1.0 embedding_seed=0 word2vec_training,8.169,0.671
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=1.0 embedding_seed=0 validation_split_seed71_ratio0.8,0.579,0.571
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=4.0 embedding_seed=0 alias_node_preprocessing,0.099,0.553
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=4.0 embedding_seed=0 walk_generation,11.53,0.666
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=4.0 embedding_seed=0 word2vec_training,8.021,0.67
+lastfm_asia,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=4.0 embedding_seed=0 validation_split_seed71_ratio0.8,0.514,0.573
+lastfm_asia,deepwalk,standard,20,5,deepwalk full_graph seed=0 walk_generation,2.662,0.788
+lastfm_asia,deepwalk,standard,20,5,deepwalk full_graph seed=0 word2vec_training,214.592,0.796
+lastfm_asia,deepwalk,standard,20,5,node_classification_all_ratios_seed0,20.096,0.589
+lastfm_asia,deepwalk,standard,20,5,deepwalk full_graph seed=1 walk_generation,3.157,0.8
+lastfm_asia,deepwalk,standard,20,5,deepwalk full_graph seed=1 word2vec_training,230.63,0.807
+lastfm_asia,deepwalk,standard,20,5,node_classification_all_ratios_seed1,22.794,0.51
+lastfm_asia,deepwalk,standard,20,5,deepwalk full_graph seed=2 walk_generation,2.989,0.724
+lastfm_asia,deepwalk,standard,20,5,deepwalk full_graph seed=2 word2vec_training,239.851,0.733
+lastfm_asia,deepwalk,standard,20,5,node_classification_all_ratios_seed2,22.599,0.522
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec full_graph seed=0 alias_node_preprocessing,0.102,0.507
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec full_graph seed=0 walk_generation,18.017,0.722
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec full_graph seed=0 word2vec_training,94.375,0.731
+lastfm_asia,node2vec,rejection_sampling,20,5,node_classification_all_ratios_seed0,39.335,0.529
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec full_graph seed=1 alias_node_preprocessing,0.087,0.514
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec full_graph seed=1 walk_generation,16.112,0.732
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec full_graph seed=1 word2vec_training,94.534,0.742
+lastfm_asia,node2vec,rejection_sampling,20,5,node_classification_all_ratios_seed1,35.684,0.54
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec full_graph seed=2 alias_node_preprocessing,0.089,0.525
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec full_graph seed=2 walk_generation,17.295,0.734
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec full_graph seed=2 word2vec_training,93.437,0.743
+lastfm_asia,node2vec,rejection_sampling,20,5,node_classification_all_ratios_seed2,40.918,0.544
+lastfm_asia,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=0 walk_generation,3.587,0.751
+lastfm_asia,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=0 word2vec_training,228.88,0.758
+lastfm_asia,deepwalk,standard,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed0,233.198,0.758
+lastfm_asia,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=1 walk_generation,2.923,0.751
+lastfm_asia,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=1 word2vec_training,198.924,0.76
+lastfm_asia,deepwalk,standard,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed1,202.512,0.76
+lastfm_asia,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=2 walk_generation,2.855,0.754
+lastfm_asia,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=2 word2vec_training,207.272,0.763
+lastfm_asia,deepwalk,standard,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed2,211.122,0.763
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=0 alias_node_preprocessing,0.103,0.281
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=0 walk_generation,21.869,0.716
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=0 word2vec_training,82.409,0.72
+lastfm_asia,node2vec,rejection_sampling,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed0,105.174,0.72
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=1 alias_node_preprocessing,0.062,0.506
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=1 walk_generation,13.875,0.718
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=1 word2vec_training,76.781,0.721
+lastfm_asia,node2vec,rejection_sampling,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed1,91.55,0.721
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=2 alias_node_preprocessing,0.089,0.511
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=2 walk_generation,15.107,0.725
+lastfm_asia,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=2 word2vec_training,75.631,0.727
+lastfm_asia,node2vec,rejection_sampling,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed2,91.622,0.727
+lastfm_asia,deepwalk,standard,20,5,community_kmeans_k18_seed0,0.649,0.542
+lastfm_asia,deepwalk,standard,20,5,community_kmeans_k18_seed1,0.58,0.547
+lastfm_asia,deepwalk,standard,20,5,community_kmeans_k18_seed2,0.528,0.551
+lastfm_asia,node2vec,rejection_sampling,20,5,community_kmeans_k18_seed0,0.474,0.556
+lastfm_asia,node2vec,rejection_sampling,20,5,community_kmeans_k18_seed1,0.627,0.561
+lastfm_asia,node2vec,rejection_sampling,20,5,community_kmeans_k18_seed2,0.557,0.565
+facebook,dataset_loader,n/a,0,0,cache_only_graph_load,0.549,0.531
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=1.0 embedding_seed=0 alias_node_preprocessing,0.421,0.537
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=1.0 embedding_seed=0 walk_generation,5.613,0.943
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=1.0 embedding_seed=0 word2vec_training,34.143,0.958
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=1.0 embedding_seed=0 validation_split_seed71_ratio0.8,0.673,0.661
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=4.0 embedding_seed=0 alias_node_preprocessing,0.416,0.611
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=4.0 embedding_seed=0 walk_generation,37.839,0.947
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=4.0 embedding_seed=0 word2vec_training,31.652,0.961
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=1.0 q=4.0 embedding_seed=0 validation_split_seed71_ratio0.8,0.908,0.651
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=1.0 embedding_seed=0 alias_node_preprocessing,0.407,0.601
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=1.0 embedding_seed=0 walk_generation,30.376,0.989
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=1.0 embedding_seed=0 word2vec_training,32.162,1.003
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=1.0 embedding_seed=0 validation_split_seed71_ratio0.8,0.989,0.696
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=4.0 embedding_seed=0 alias_node_preprocessing,0.416,0.646
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=4.0 embedding_seed=0 walk_generation,39.291,0.961
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=4.0 embedding_seed=0 word2vec_training,31.402,0.975
+facebook,node2vec,rejection_sampling,10,1,node2vec tuning p=4.0 q=4.0 embedding_seed=0 validation_split_seed71_ratio0.8,0.909,0.669
+facebook,deepwalk,standard,20,5,deepwalk full_graph seed=0 walk_generation,11.316,1.316
+facebook,deepwalk,standard,20,5,deepwalk full_graph seed=0 word2vec_training,716.673,1.332
+facebook,deepwalk,standard,20,5,node_classification_all_ratios_seed0,27.108,0.342
+facebook,deepwalk,standard,20,5,deepwalk full_graph seed=1 walk_generation,16.626,1.286
+facebook,deepwalk,standard,20,5,deepwalk full_graph seed=1 word2vec_training,721.689,1.301
+facebook,deepwalk,standard,20,5,node_classification_all_ratios_seed1,25.309,0.359
+facebook,deepwalk,standard,20,5,deepwalk full_graph seed=2 walk_generation,16.519,1.274
+facebook,deepwalk,standard,20,5,deepwalk full_graph seed=2 word2vec_training,721.227,1.316
+facebook,deepwalk,standard,20,5,node_classification_all_ratios_seed2,25.293,0.375
+facebook,node2vec,rejection_sampling,20,5,node2vec full_graph seed=0 alias_node_preprocessing,0.328,0.338
+facebook,node2vec,rejection_sampling,20,5,node2vec full_graph seed=0 walk_generation,18.211,1.322
+facebook,node2vec,rejection_sampling,20,5,node2vec full_graph seed=0 word2vec_training,316.794,1.321
+facebook,node2vec,rejection_sampling,20,5,node_classification_all_ratios_seed0,40.582,0.392
+facebook,node2vec,rejection_sampling,20,5,node2vec full_graph seed=1 alias_node_preprocessing,0.376,0.353
+facebook,node2vec,rejection_sampling,20,5,node2vec full_graph seed=1 walk_generation,16.542,1.335
+facebook,node2vec,rejection_sampling,20,5,node2vec full_graph seed=1 word2vec_training,320.323,1.335
+facebook,node2vec,rejection_sampling,20,5,node_classification_all_ratios_seed1,42.031,0.407
+facebook,node2vec,rejection_sampling,20,5,node2vec full_graph seed=2 alias_node_preprocessing,0.451,0.368
+facebook,node2vec,rejection_sampling,20,5,node2vec full_graph seed=2 walk_generation,16.635,1.349
+facebook,node2vec,rejection_sampling,20,5,node2vec full_graph seed=2 word2vec_training,314.806,1.349
+facebook,node2vec,rejection_sampling,20,5,node_classification_all_ratios_seed2,42.633,0.422
+facebook,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=0 walk_generation,16.291,1.349
+facebook,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=0 word2vec_training,702.681,1.391
+facebook,deepwalk,standard,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed0,723.629,1.391
+facebook,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=1 walk_generation,17.056,1.391
+facebook,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=1 word2vec_training,740.232,1.409
+facebook,deepwalk,standard,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed1,762.274,1.409
+facebook,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=2 walk_generation,20.631,1.278
+facebook,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=2 word2vec_training,776.451,1.298
+facebook,deepwalk,standard,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed2,801.72,1.298
+facebook,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=0 alias_node_preprocessing,0.614,0.307
+facebook,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=0 walk_generation,20.515,1.285
+facebook,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=0 word2vec_training,345.199,1.29
+facebook,node2vec,rejection_sampling,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed0,370.811,1.29
+facebook,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=1 alias_node_preprocessing,0.524,0.313
+facebook,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=1 walk_generation,19.708,1.289
+facebook,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=1 word2vec_training,357.126,1.295
+facebook,node2vec,rejection_sampling,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed1,382.164,1.295
+facebook,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=2 alias_node_preprocessing,0.636,0.322
+facebook,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=2 walk_generation,22.575,1.298
+facebook,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=2 word2vec_training,346.389,1.302
+facebook,node2vec,rejection_sampling,20,5,link_prediction_10pct_test_holdout_and_logistic_regression_seed2,374.558,1.302
+facebook,deepwalk,standard,20,5,community_kmeans_k4_seed0,1.465,0.384
+facebook,deepwalk,standard,20,5,community_kmeans_k4_seed1,1.167,0.398
+facebook,deepwalk,standard,20,5,community_kmeans_k4_seed2,1.159,0.412
+facebook,node2vec,rejection_sampling,20,5,community_kmeans_k4_seed0,1.158,0.426
+facebook,node2vec,rejection_sampling,20,5,community_kmeans_k4_seed1,1.134,0.44
+facebook,node2vec,rejection_sampling,20,5,community_kmeans_k4_seed2,1.05,0.454
+pyg_blogcatalog,dataset_loader,n/a,0,0,cache_only_graph_and_label_load,7.685,0.656
+pyg_blogcatalog,graphsage,node_features,0,5,cache_only_feature_load,0.308,0.659
+pyg_blogcatalog,graphsage,raw_node_features,0,5,node_features,0.048,0.654
+pyg_blogcatalog,graphsage,n/a,0,5,full_batch_training_seed0_ratio0.5,246.816,5.139
+pyg_blogcatalog,graphsage,n/a,0,5,evaluation_seed0_ratio0.5,119.226,4.739
+pyg_blogcatalog,graphsage,n/a,0,5,full_batch_training_seed1_ratio0.5,298.51,5.187
+pyg_blogcatalog,graphsage,n/a,0,5,evaluation_seed1_ratio0.5,36.789,4.981
+pyg_blogcatalog,graphsage,n/a,0,5,full_batch_training_seed2_ratio0.5,319.217,5.23
+pyg_blogcatalog,graphsage,n/a,0,5,evaluation_seed2_ratio0.5,158.141,5.153
+pyg_blogcatalog,graphsage,n/a,0,5,full_batch_training_seed0_ratio0.9,371.929,5.586
+pyg_blogcatalog,graphsage,n/a,0,5,evaluation_seed0_ratio0.9,31.312,5.423
+pyg_blogcatalog,graphsage,n/a,0,5,full_batch_training_seed1_ratio0.9,369.442,5.474
+pyg_blogcatalog,graphsage,n/a,0,5,evaluation_seed1_ratio0.9,32.474,5.063
+pyg_blogcatalog,graphsage,n/a,0,5,full_batch_training_seed2_ratio0.9,404.616,5.623
+pyg_blogcatalog,graphsage,n/a,0,5,evaluation_seed2_ratio0.9,145.699,5.7
+pyg_blogcatalog,deepwalk,standard,20,5,graphsage_comparison_node_classification_seed0,2.796,0.348
+pyg_blogcatalog,deepwalk,standard,20,5,graphsage_comparison_node_classification_seed1,2.59,0.348
+pyg_blogcatalog,deepwalk,standard,20,5,graphsage_comparison_node_classification_seed2,2.987,0.348
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,graphsage_comparison_node_classification_seed0,2.919,0.348
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,graphsage_comparison_node_classification_seed1,2.695,0.348
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,graphsage_comparison_node_classification_seed2,3.025,0.348

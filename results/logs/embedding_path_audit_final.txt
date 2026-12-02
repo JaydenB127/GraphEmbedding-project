@@ -1,0 +1,48 @@
+LEGACY_SOURCE_REFERENCES (read-only scan; no training)
+SOURCE file=scripts\run_node2vec_lp_sensitivity.py line=248 text="pyg_blogcatalog_node2vec_num_walks20_epochs5_p{}_q{}_seed0.npz".format(best_p, best_q))
+SOURCE file=scripts\run_node2vec_lp_sensitivity.py line=277 text=deep_path = embedding_dir / "pyg_blogcatalog_deepwalk_seed{}.npz".format(seed)
+SOURCE file=scripts\run_node2vec_lp_sensitivity.py line=297 text="pyg_blogcatalog_node2vec_num_walks20_epochs5_p{}_q{}_seed{}.npz".format(best_p, best_q, seed))
+SOURCE file=scripts\run_node2vec_lp_sensitivity.py line=317 text=emb = load_embedding(embedding_dir / "pyg_blogcatalog_deepwalk_seed{}.npz".format(seed),
+SOURCE file=scripts\run_node2vec_rejection_downstream.py line=249 text="pyg_blogcatalog_node2vec_rejection_sampling_p{}_q{}_20w5e_seed0.npz".format(best_p, best_q))
+SOURCE file=scripts\run_node2vec_rejection_downstream.py line=285 text=deep_path = embeddings_dir / "pyg_blogcatalog_deepwalk_seed{}.npz".format(seed)
+SOURCE file=scripts\run_node2vec_rejection_downstream.py line=308 text="pyg_blogcatalog_node2vec_rejection_sampling_p{}_q{}_20w5e_seed{}.npz".format(best_p, best_q, seed))
+SOURCE file=scripts\run_node2vec_validation_downstream.py line=244 text="pyg_blogcatalog_node2vec_p{}_q{}_num_walks20_epochs5_seed0.npz".format(best_p, best_q))
+SOURCE file=scripts\run_node2vec_validation_downstream.py line=279 text=deep_path = embeddings_dir / "pyg_blogcatalog_deepwalk_seed{}.npz".format(seed)
+SOURCE file=scripts\run_node2vec_validation_downstream.py line=302 text="pyg_blogcatalog_node2vec_p{}_q{}_num_walks20_epochs5_seed{}.npz".format(best_p, best_q, seed))
+SOURCE file=scripts\run_step4.py line=101 text=deepwalk_path = root / "embeddings" / "pyg_blogcatalog_deepwalk_seed0.npz"
+GUARD script=scripts/run_node2vec_lp_sensitivity.py status=refuses_before_legacy_load_or_write; use=run_groups23.py
+GUARD script=scripts/run_node2vec_rejection_downstream.py status=refuses_before_legacy_load_or_write; use=run_groups23.py
+GUARD script=scripts/run_node2vec_validation_downstream.py status=refuses_before_legacy_load_or_write; use=run_groups23.py
+GUARD script=scripts/run_step4.py status=refuses_before_legacy_load_or_write; use=run_groups23.py
+LEGACY_PATH_CHECK path=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_blogcatalog_deepwalk_seed0.npz exists=False
+LEGACY_PATH_CHECK path=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_flickr_deepwalk_seed0.npz exists=False
+LEGACY_PATH_CHECK node2vec_active_directory_matches=14 archived_node2vec_files=9
+DRY_CHECK consumer=run_remaining.py mode=evaluation_only training=NO
+LOAD script=run_remaining.py dataset=pyg_blogcatalog seed=0 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_blogcatalog_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed0.npz exists=True
+LOAD script=run_remaining.py dataset=pyg_blogcatalog seed=1 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_blogcatalog_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed1.npz exists=True
+LOAD script=run_remaining.py dataset=pyg_blogcatalog seed=2 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_blogcatalog_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed2.npz exists=True
+LOAD script=run_remaining.py dataset=pyg_blogcatalog seed=3 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_blogcatalog_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed3.npz exists=True
+LOAD script=run_remaining.py dataset=pyg_blogcatalog seed=4 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_blogcatalog_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed4.npz exists=True
+LOAD script=run_remaining.py dataset=pyg_flickr seed=0 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_flickr_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed0.npz exists=True
+LOAD script=run_remaining.py dataset=pyg_flickr seed=1 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_flickr_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed1.npz exists=True
+LOAD script=run_remaining.py dataset=pyg_flickr seed=2 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_flickr_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed2.npz exists=True
+LOAD script=run_remaining.py dataset=pyg_flickr seed=3 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_flickr_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed3.npz exists=True
+LOAD script=run_remaining.py dataset=pyg_flickr seed=4 file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_flickr_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed4.npz exists=True
+LOAD script=plot_embeddings.py dataset=lastfm_asia model=deepwalk file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\lastfm_asia_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed0.npz exists=True
+LOAD script=plot_embeddings.py dataset=pyg_blogcatalog model=deepwalk file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_blogcatalog_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed0.npz exists=True
+LOAD script=evaluate_musae_references.py dataset=lastfm_asia seed=0 model=deepwalk file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\lastfm_asia_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed0.npz exists=True
+LOAD script=evaluate_musae_references.py dataset=lastfm_asia seed=1 model=deepwalk file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\lastfm_asia_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed1.npz exists=True
+LOAD script=evaluate_musae_references.py dataset=lastfm_asia seed=2 model=deepwalk file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\lastfm_asia_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed2.npz exists=True
+LOAD script=evaluate_musae_references.py dataset=facebook seed=0 model=deepwalk file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\facebook_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed0.npz exists=True
+LOAD script=evaluate_musae_references.py dataset=facebook seed=1 model=deepwalk file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\facebook_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed1.npz exists=True
+LOAD script=evaluate_musae_references.py dataset=facebook seed=2 model=deepwalk file=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\facebook_deepwalk_reference_samplerstandard_pna_qna_hs1_negative5_num_walks20_epochs5_seed2.npz exists=True
+ARCHIVED_NODE2VEC count=9 directory=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\old_buggy_sampler
+ARCHIVE file=facebook_node2vec_rejection_sampling_num_walks20_epochs5_seed0_20261128_2315.npz bytes=10723309
+ARCHIVE file=facebook_node2vec_rejection_sampling_num_walks20_epochs5_seed1_20261128_2315.npz bytes=10723131
+ARCHIVE file=facebook_node2vec_rejection_sampling_num_walks20_epochs5_seed2_20261128_2315.npz bytes=10724215
+ARCHIVE file=lastfm_asia_node2vec_rejection_sampling_num_walks20_epochs5_seed0_20261128_2315.npz bytes=3639230
+ARCHIVE file=lastfm_asia_node2vec_rejection_sampling_num_walks20_epochs5_seed1_20261128_2315.npz bytes=3639737
+ARCHIVE file=lastfm_asia_node2vec_rejection_sampling_num_walks20_epochs5_seed2_20261128_2315.npz bytes=3639679
+ARCHIVE file=pyg_blogcatalog_node2vec_rejection_sampling_p4.0_q4.0_20w5e_seed0.npz bytes=2475212
+ARCHIVE file=pyg_blogcatalog_node2vec_rejection_sampling_p4.0_q4.0_20w5e_seed1.npz bytes=2475010
+ARCHIVE file=pyg_blogcatalog_node2vec_rejection_sampling_p4.0_q4.0_20w5e_seed2.npz bytes=2475292

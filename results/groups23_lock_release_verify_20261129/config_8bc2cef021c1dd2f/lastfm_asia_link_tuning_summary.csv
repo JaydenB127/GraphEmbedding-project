@@ -1,0 +1,5 @@
+p,q,dataset,task,seeds,num_walks,epochs,hs,negative,sampler,auc_mean_across_seeds,auc_std_across_seeds,ap_mean_across_seeds,ap_std_across_seeds
+0.25,0.25,lastfm_asia,link_prediction,1,2,1,0,5,rejection_v2,0.7490373949390228,0.0,0.7892844314662426,0.0
+0.25,1.0,lastfm_asia,link_prediction,1,2,1,0,5,rejection_v2,0.7585291030042691,0.0,0.7911057981061222,0.0
+1.0,0.25,lastfm_asia,link_prediction,1,2,1,0,5,rejection_v2,0.7520566757448092,0.0,0.7894293278890232,0.0
+1.0,1.0,lastfm_asia,link_prediction,1,2,1,0,5,standardwalk_v1,0.7666422160649633,0.0,0.8001717192938677,0.0

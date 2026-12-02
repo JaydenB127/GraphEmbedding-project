@@ -1,0 +1,5 @@
+ap,auc,dataset,epochs,hs,model,negative,num_walks,p,q,sampler,seed,stage,task,validation_edge_split_seed
+0.7892844314662426,0.7490373949390228,lastfm_asia,1,0,node2vec_link_tuning,5,2,0.25,0.25,rejection_v2,0,n2v_tuning_validation,link_prediction,700
+0.7911057981061222,0.7585291030042691,lastfm_asia,1,0,node2vec_link_tuning,5,2,0.25,1.0,rejection_v2,0,n2v_tuning_validation,link_prediction,700
+0.7894293278890232,0.7520566757448092,lastfm_asia,1,0,node2vec_link_tuning,5,2,1.0,0.25,rejection_v2,0,n2v_tuning_validation,link_prediction,700
+0.8001717192938677,0.7666422160649633,lastfm_asia,1,0,deepwalk_unified,5,2,1.0,1.0,standardwalk_v1,0,n2v_tuning_validation,link_prediction,700

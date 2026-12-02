@@ -1,0 +1,8 @@
+model=node2vec; sampler=rejection_sampling; dataset=pyg_blogcatalog; p=0.25; q=0.25; num_walks=10; walk_length=40; window=10; dim=128; epochs=1
+MEASURED graph-load wall seconds: 9.768
+MEASURED alias-node preprocessing wall seconds: 0.310
+MEASURED walk-generation wall seconds: 17.561
+MEASURED Word2Vec wall seconds: 7.207
+MEASURED peak process-tree RSS GB: graph_load=0.584; alias_preprocessing=0.594; walks=1.049; training=1.005
+MEASURED one-config wall seconds (excluding shared graph load): 25.077
+PROJECTED nine-config grid wall seconds (one shared graph load + 9 x measured config stages): 235.465

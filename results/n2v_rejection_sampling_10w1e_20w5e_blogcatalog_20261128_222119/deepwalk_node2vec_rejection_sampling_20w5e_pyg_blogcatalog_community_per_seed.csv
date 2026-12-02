@@ -1,0 +1,7 @@
+dataset,model,sampler,num_walks,epochs,seed,k,p,q,nmi,ari
+pyg_blogcatalog,deepwalk,standard,20,5,0,6,,,0.213884,0.124665
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,0,6,4.0,4.0,0.185898,0.094373
+pyg_blogcatalog,deepwalk,standard,20,5,1,6,,,0.172983,0.085649
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,1,6,4.0,4.0,0.236509,0.138276
+pyg_blogcatalog,deepwalk,standard,20,5,2,6,,,0.175071,0.091541
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,2,6,4.0,4.0,0.240476,0.11972

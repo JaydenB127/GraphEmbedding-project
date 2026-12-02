@@ -1,0 +1,5 @@
+NOT FINAL: Step 1 stopped before completing the requested five embedding seeds on both datasets. Only pyg_blogcatalog seeds 0 and 1 completed; pyg_flickr was not started. No complete five-seed F1 table was written.
+Completed pyg_blogcatalog seed 0: walks 19.524 s / 950.7 MB peak; Word2Vec 1567.210 s / 956.8 MB peak; embedding save 0.189 s / 362.4 MB peak; evaluation 11.347 s / 389.7 MB peak.
+Completed pyg_blogcatalog seed 1: walks 8.309 s / 848.9 MB peak; Word2Vec 155.012 s / 860.8 MB peak; embedding save 0.233 s / 779.6 MB peak; evaluation 35.752 s / 785.6 MB peak.
+Word2Vec training time varied sharply between seeds. Seed 0 had a prolonged stall during epoch 3; seed 1 ran at ordinary speed. Seed embeddings are preserved in results/embeddings/pyg_blogcatalog_deepwalk_seed0.npz and seed1.npz, with node_ids and epochs/num_walks metadata.
+The remaining Step 1 models, Steps 2-5, and their result tables were not run. Existing pipeline-check outputs were not overwritten.

@@ -1,0 +1,9 @@
+dataset,model,sampler,num_walks,epochs,p,q,validation_seed,validation_train_ratio,micro_f1,macro_f1
+lastfm_asia,node2vec,rejection_sampling,10,1,1.0,1.0,71,0.8,0.8681967213114754,0.7920388990185437
+lastfm_asia,node2vec,rejection_sampling,10,1,1.0,4.0,71,0.8,0.8681967213114754,0.7879063410944876
+lastfm_asia,node2vec,rejection_sampling,10,1,4.0,1.0,71,0.8,0.8695081967213115,0.7851958492256449
+lastfm_asia,node2vec,rejection_sampling,10,1,4.0,4.0,71,0.8,0.8636065573770492,0.7835683869240362
+facebook,node2vec,rejection_sampling,10,1,1.0,1.0,71,0.8,0.9025367156208278,0.8950999498113399
+facebook,node2vec,rejection_sampling,10,1,1.0,4.0,71,0.8,0.8934134401424121,0.884967207052419
+facebook,node2vec,rejection_sampling,10,1,4.0,1.0,71,0.8,0.900089007565643,0.8929595915316192
+facebook,node2vec,rejection_sampling,10,1,4.0,4.0,71,0.8,0.8920783266577659,0.8840752731623707

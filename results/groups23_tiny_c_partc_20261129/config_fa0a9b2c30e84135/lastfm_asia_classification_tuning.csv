@@ -1,0 +1,5 @@
+dataset,stage,task,model,p,q,seed,validation_splits,micro_f1_mean_over_splits,micro_f1_std_over_splits,macro_f1_mean_over_splits,macro_f1_std_over_splits,sampler,hs,negative,num_walks,epochs
+lastfm_asia,n2v_tuning_validation,node_classification,node2vec_tuning,0.25,0.25,0,1,0.20225603357817418,0.0,0.027887991069851657,0.0,rejection_v2,0,5,2,1
+lastfm_asia,n2v_tuning_validation,node_classification,node2vec_tuning,0.25,1.0,0,1,0.19779643231899266,0.0,0.023856264240644978,0.0,rejection_v2,0,5,2,1
+lastfm_asia,n2v_tuning_validation,node_classification,node2vec_tuning,1.0,0.25,0,1,0.19648478488982163,0.0,0.025545333108707213,0.0,rejection_v2,0,5,2,1
+lastfm_asia,n2v_tuning_validation,node_classification,deepwalk_unified,1.0,1.0,0,1,0.20383001049317942,0.0,0.027670181173040334,0.0,standardwalk_v1,0,5,2,1

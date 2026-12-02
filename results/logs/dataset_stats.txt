@@ -1,0 +1,6 @@
+Graph counts are observed after conversion to a simple undirected graph and self-loop removal; no largest-component filtering.
+original_blogcatalog: MISSING (data/blogcatalog/ is absent; loader does not download).
+pyg_blogcatalog: nodes=5196, edges=171743, classes=6, connected_components=1, self_loops=0
+pyg_flickr: nodes=7575, edges=239738, classes=9, connected_components=1, self_loops=0
+lastfm_asia: ERROR URLError: DNS resolution failed for graphmining.ai; counts unavailable.
+facebook_page_page: ERROR URLError: DNS resolution failed for graphmining.ai; counts unavailable.

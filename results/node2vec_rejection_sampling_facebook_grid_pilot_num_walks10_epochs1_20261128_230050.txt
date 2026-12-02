@@ -1,0 +1,11 @@
+Dataset loader observations (all local Musae files; no downloads)
+dataset | nodes | edges after undirecting/deduplication and removing self-loops | classes | self-loops | directed | integer labels
+lastfm_asia | 7624 | 27806 | 18 | 0 | False | True
+facebook | 22470 | 170823 | 4 | 0 | False | True
+
+Pilot config: model=node2vec; sampler=rejection_sampling; dataset=facebook; p=1; q=4; num_walks=10; walk_length=40; window=10; dim=128; epochs=1
+MEASURED graph load: 0.639s; peak RSS 0.195 GB
+MEASURED alias-node preprocessing: 0.342s; peak RSS 0.201 GB
+MEASURED walks: 39.466s; peak RSS 0.893 GB
+MEASURED Word2Vec: 29.983s; peak RSS 0.907 GB
+PROJECTED four-point grid {1,4}x{1,4}: 279.803 s (one graph load + 4 x measured alias/walk/Word2Vec stages); below 45-minute threshold.

@@ -1,0 +1,10 @@
+dataset,model,sampler,num_walks,epochs,p,q,embedding_seed,validation_seed,validation_train_ratio,micro_f1,macro_f1
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,0.25,0.25,0,71,0.8,0.6865384615384615,0.6718429168004533
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,0.25,1.0,0,71,0.8,0.6990384615384615,0.6844446845548554
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,0.25,4.0,0,71,0.8,0.7182692307692308,0.7037631358010713
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,1.0,0.25,0,71,0.8,0.6894230769230769,0.6732148586409785
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,1.0,1.0,0,71,0.8,0.6990384615384615,0.6846573524350735
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,1.0,4.0,0,71,0.8,0.7240384615384615,0.7085619779125677
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,4.0,0.25,0,71,0.8,0.6942307692307692,0.6780474062545334
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,4.0,1.0,0,71,0.8,0.7028846153846153,0.6874083705348327
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,4.0,4.0,0,71,0.8,0.7298076923076923,0.7139050411901677

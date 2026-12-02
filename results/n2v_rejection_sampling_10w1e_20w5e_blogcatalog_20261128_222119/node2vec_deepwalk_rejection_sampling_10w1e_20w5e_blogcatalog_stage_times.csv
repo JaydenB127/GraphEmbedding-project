@@ -1,0 +1,77 @@
+dataset,model,sampler,num_walks,epochs,stage,wall_seconds,peak_rss_gb
+pyg_blogcatalog,dataset,standard,0,0,cache_only_graph_load,7.432,0.606
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=0.25 alias_preprocessing p=0.25 q=0.25,0.385,0.616
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=0.25 walk_generation,17.343,1.065
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=0.25 word2vec_training,7.227,1.027
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=0.25 validation_split_evaluation_seed=71_ratio=0.8,0.298,0.971
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=1.0 alias_preprocessing p=0.25 q=1.0,0.409,0.96
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=1.0 walk_generation,14.566,1.078
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=1.0 word2vec_training,7.541,1.044
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=1.0 validation_split_evaluation_seed=71_ratio=0.8,0.249,0.984
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=4.0 alias_preprocessing p=0.25 q=4.0,0.361,0.972
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=4.0 walk_generation,21.941,1.075
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=4.0 word2vec_training,7.689,1.048
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=0.25 q=4.0 validation_split_evaluation_seed=71_ratio=0.8,0.175,0.981
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=0.25 alias_preprocessing p=1.0 q=0.25,0.344,0.979
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=0.25 walk_generation,14.365,1.062
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=0.25 word2vec_training,8.069,0.978
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=0.25 validation_split_evaluation_seed=71_ratio=0.8,0.727,0.894
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=1.0 alias_preprocessing p=1.0 q=1.0,0.414,0.881
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=1.0 walk_generation,2.361,0.97
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=1.0 word2vec_training,7.996,0.953
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=1.0 validation_split_evaluation_seed=71_ratio=0.8,0.338,0.894
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=4.0 alias_preprocessing p=1.0 q=4.0,0.417,0.882
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=4.0 walk_generation,20.113,0.944
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=4.0 word2vec_training,7.892,0.788
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=1.0 q=4.0 validation_split_evaluation_seed=71_ratio=0.8,1.67,0.729
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=0.25 alias_preprocessing p=4.0 q=0.25,0.451,0.718
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=0.25 walk_generation,13.728,0.795
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=0.25 word2vec_training,8.514,0.782
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=0.25 validation_split_evaluation_seed=71_ratio=0.8,0.373,0.728
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=1.0 alias_preprocessing p=4.0 q=1.0,0.38,0.716
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=1.0 walk_generation,12.299,0.794
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=1.0 word2vec_training,8.268,0.786
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=1.0 validation_split_evaluation_seed=71_ratio=0.8,0.231,0.733
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=4.0 alias_preprocessing p=4.0 q=4.0,0.431,0.721
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=4.0 walk_generation,20.413,0.799
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=4.0 word2vec_training,7.902,0.787
+pyg_blogcatalog,node2vec,rejection_sampling,10,1,node2vec validation embedding_seed=0 p=4.0 q=4.0 validation_split_evaluation_seed=71_ratio=0.8,0.252,0.738
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec FINAL full_graph seed=0 p=4.0 q=4.0 alias_preprocessing p=4.0 q=4.0,0.456,0.726
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec FINAL full_graph seed=0 p=4.0 q=4.0 walk_generation,41.912,0.841
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec FINAL full_graph seed=0 p=4.0 q=4.0 word2vec_training,79.044,0.842
+pyg_blogcatalog,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=0 walk_generation,3.047,0.876
+pyg_blogcatalog,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=0 word2vec_training,182.997,0.887
+pyg_blogcatalog,deepwalk,standard,20,5,link_prediction split_and_logistic_regression seed=0 test_edges_removed=10pct,191.218,0.887
+pyg_blogcatalog,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=1 walk_generation,4.108,0.916
+pyg_blogcatalog,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=1 word2vec_training,166.52,0.92
+pyg_blogcatalog,deepwalk,standard,20,5,link_prediction split_and_logistic_regression seed=1 test_edges_removed=10pct,175.577,0.92
+pyg_blogcatalog,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=2 walk_generation,3.924,0.9
+pyg_blogcatalog,deepwalk,standard,20,5,deepwalk link_prediction masked_graph seed=2 word2vec_training,157.56,0.907
+pyg_blogcatalog,deepwalk,standard,20,5,link_prediction split_and_logistic_regression seed=2 test_edges_removed=10pct,165.675,0.907
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=0 alias_preprocessing p=4.0 q=4.0,0.338,0.728
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=0 walk_generation,36.625,0.919
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=0 word2vec_training,67.044,0.921
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,link_prediction split_and_logistic_regression seed=0 test_edges_removed=10pct,107.852,0.96
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=1 alias_preprocessing p=4.0 q=4.0,0.341,0.792
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=1 walk_generation,28.53,0.914
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=1 word2vec_training,65.76,0.917
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,link_prediction split_and_logistic_regression seed=1 test_edges_removed=10pct,98.162,0.967
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=2 alias_preprocessing p=4.0 q=4.0,0.299,0.802
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=2 walk_generation,28.855,0.927
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec link_prediction masked_graph seed=2 word2vec_training,61.802,0.93
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,link_prediction split_and_logistic_regression seed=2 test_edges_removed=10pct,94.679,0.973
+pyg_blogcatalog,deepwalk,standard,20,5,community_embedding_load seed=0,0.033,0.805
+pyg_blogcatalog,deepwalk,standard,20,5,community_kmeans_k6 seed=0,0.338,0.819
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,community_kmeans_k6 seed=0,0.289,0.82
+pyg_blogcatalog,deepwalk,standard,20,5,community_embedding_load seed=1,0.021,0.781
+pyg_blogcatalog,deepwalk,standard,20,5,community_kmeans_k6 seed=1,0.241,0.791
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec community full_graph seed=1 p=4.0 q=4.0 alias_preprocessing p=4.0 q=4.0,0.384,0.779
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec community full_graph seed=1 p=4.0 q=4.0 walk_generation,28.941,0.9
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec community full_graph seed=1 p=4.0 q=4.0 word2vec_training,61.117,0.903
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,community_kmeans_k6 seed=1,0.272,0.808
+pyg_blogcatalog,deepwalk,standard,20,5,community_embedding_load seed=2,0.021,0.798
+pyg_blogcatalog,deepwalk,standard,20,5,community_kmeans_k6 seed=2,0.235,0.808
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec community full_graph seed=2 p=4.0 q=4.0 alias_preprocessing p=4.0 q=4.0,0.364,0.796
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec community full_graph seed=2 p=4.0 q=4.0 walk_generation,28.463,0.911
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,node2vec community full_graph seed=2 p=4.0 q=4.0 word2vec_training,59.316,0.912
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,community_kmeans_k6 seed=2,0.249,0.819

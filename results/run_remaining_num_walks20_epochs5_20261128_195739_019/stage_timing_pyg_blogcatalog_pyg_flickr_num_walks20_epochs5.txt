@@ -1,0 +1,5 @@
+Stage timing report; num_walks=20, epochs=5.
+pyg_blogcatalog median Word2Vec seconds/seed: 211.944 (4 timed seeds; pyg_blogcatalog seed 0 excluded as anomaly).
+pyg_flickr median Word2Vec seconds/seed: 217.310 (5 timed seeds).
+pyg_blogcatalog seed 0: 1567.210 s, listed separately as the observed anomaly; seed 1: 155.012 s.
+Multi-worker Word2Vec with 4 workers is not bitwise reproducible even with a fixed seed.

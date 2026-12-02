@@ -1,0 +1,7 @@
+model=node2vec; dataset=pyg_blogcatalog; p=1; q=1; num_walks=20; walk_length=40; window=10; dim=128; epochs=5
+MEASURED one-config total wall seconds (graph load + alias + walks + Word2Vec): 142.573
+MEASURED alias preprocessing seconds: 42.847
+MEASURED walk generation seconds: 20.705
+MEASURED Word2Vec training seconds: 71.118
+MEASURED peak RSS GB: graph_load=0.583; alias_preprocessing=1.275; walks=1.493; Word2Vec=1.411
+PROJECTED full 25-point grid seconds (one graph load + 25 x measured alias/walk/Word2Vec stages): 3374.661

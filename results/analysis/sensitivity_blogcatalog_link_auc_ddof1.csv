@@ -1,0 +1,5 @@
+dataset,model,num_walks,epochs,auc_mean,auc_std_ddof1,n
+pyg_blogcatalog,deepwalk_unified,10,1,0.8458060533934887,0.0032093381271832574,3
+pyg_blogcatalog,deepwalk_unified,10,5,0.7625351235151719,0.008625415956398867,3
+pyg_blogcatalog,deepwalk_unified,20,1,0.8204409396690716,0.0028336325257265847,3
+pyg_blogcatalog,deepwalk_unified,20,5,0.7646414071015428,0.0024803432148744575,3

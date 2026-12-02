@@ -1,0 +1,49 @@
+[
+  {
+    "fingerprint": "c94eea9a08afbdf2",
+    "profile": {
+      "datasets": [
+        "lastfm_asia",
+        "facebook",
+        "pyg_blogcatalog"
+      ],
+      "grid": [
+        0.25,
+        1.0,
+        4.0
+      ],
+      "main": {
+        "dim": 128,
+        "epochs": 5,
+        "num_walks": 20,
+        "walk_length": 40,
+        "window": 10
+      },
+      "ratios": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "tiny": false,
+      "tuning": {
+        "dim": 128,
+        "epochs": 1,
+        "num_walks": 10,
+        "walk_length": 40,
+        "window": 10
+      },
+      "tuning_splits": [
+        101,
+        202,
+        303
+      ],
+      "walk_workers": 2,
+      "word2vec_workers": 4
+    }
+  }
+]

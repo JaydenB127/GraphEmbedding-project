@@ -1,0 +1,5 @@
+NOT FINAL: Step 3 was stopped during embedding seed 0, epoch 0, at 44.45% progress. No complete epochs=5 embedding or F1 result was produced.
+Observed Gensim throughput was about 153,592 words/s on 16,627,200 walk tokens per epoch (5,196 nodes x 80 walks x 40 steps). This projects to about 9 minutes per five-epoch seed on pyg_blogcatalog.
+Using the same observed throughput, pyg_flickr has about 24,240,000 walk tokens per epoch and projects to about 13.2 minutes per five-epoch seed. Five seeds on both datasets project to about 110 minutes of Word2Vec training, excluding graph walks and evaluation.
+Step 4 was not run. The 25-point node2vec p,q validation grid at full epochs=5/num_walks=80 would add at least about 3.8 hours of Word2Vec training on pyg_blogcatalog alone, before alias preprocessing and link-prediction retraining.
+The active training process was interrupted; no seed embedding was saved. Existing pipeline-check files remain separate and unchanged.

@@ -1,0 +1,4 @@
+dataset,same_label_edges,labeled_edges,edge_homophily,multilabel_rule
+lastfm_asia,24299,27806,0.8738761418398907,same_class
+facebook,151233,170823,0.8853198925203281,same_class
+pyg_blogcatalog,68882,171743,0.40107602638826617,shares_at_least_one_label

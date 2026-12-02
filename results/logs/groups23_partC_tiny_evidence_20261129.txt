@@ -1,0 +1,141 @@
+Part C verification evidence (pipeline checks only; no real benchmark run)
+
+TINY_OUTPUT=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f
+CSV_HEAD=lastfm_asia_block.csv
+dataset,epochs,hs,macro_f1_mean,macro_f1_std,micro_f1_mean,micro_f1_std,model,negative,num_walks,objective,p,q,ratio,sampler,seed,stage,ap,auc,macro_f1_mean_over_splits,macro_f1_std_over_splits,micro_f1_mean_over_splits,micro_f1_std_over_splits,task,validation_splits,validation_edge_split_seed,selection,ari,nmi
+lastfm_asia,1,1,0.1385485218638388,0.0,0.3410084523462547,0.0,deepwalk_original,0,2,deepwalk_original,,,0.1,standardwalk_v1,0,objective_node_classification,,,,,,,,,,,,
+lastfm_asia,1,1,0.2097443569038323,0.0,0.378803777544596,0.0,deepwalk_original,0,2,deepwalk_original,,,0.5,standardwalk_v1,0,objective_node_classification,,,,,,,,,,,,
+
+CSV_HEAD=lastfm_asia_classification_tuning_summary.csv
+p,q,dataset,task,seeds,num_walks,epochs,hs,negative,sampler,validation_splits_per_embedding_seed,micro_f1_mean_over_splits_mean_across_seeds,micro_f1_mean_over_splits_std_across_seeds,macro_f1_mean_over_splits_mean_across_seeds,macro_f1_mean_over_splits_std_across_seeds
+0.25,0.25,lastfm_asia,node_classification,1,2,1,0,5,rejection_v2,1,0.1959601259181532,0.0,0.023661236212039707,0.0
+0.25,1.0,lastfm_asia,node_classification,1,2,1,0,5,rejection_v2,1,0.19884575026232948,0.0,0.027089640745817843,0.0
+
+CSV_HEAD=lastfm_asia_classification_tuning.csv
+dataset,epochs,hs,macro_f1_mean_over_splits,macro_f1_std_over_splits,micro_f1_mean_over_splits,micro_f1_std_over_splits,model,negative,num_walks,p,q,sampler,seed,stage,task,validation_splits
+lastfm_asia,1,0,0.023661236212039707,0.0,0.1959601259181532,0.0,node2vec_tuning,5,2,0.25,0.25,rejection_v2,0,n2v_tuning_validation,node_classification,1
+lastfm_asia,1,0,0.027089640745817843,0.0,0.19884575026232948,0.0,node2vec_tuning,5,2,0.25,1.0,rejection_v2,0,n2v_tuning_validation,node_classification,1
+
+CSV_HEAD=lastfm_asia_link_tuning_summary.csv
+p,q,dataset,task,seeds,num_walks,epochs,hs,negative,sampler,auc_mean_across_seeds,auc_std_across_seeds,ap_mean_across_seeds,ap_std_across_seeds
+0.25,0.25,lastfm_asia,link_prediction,1,2,1,0,5,rejection_v2,0.7490373949390228,0.0,0.7892844314662426,0.0
+0.25,1.0,lastfm_asia,link_prediction,1,2,1,0,5,rejection_v2,0.7585291030042691,0.0,0.7911057981061222,0.0
+
+CSV_HEAD=lastfm_asia_link_tuning.csv
+ap,auc,dataset,epochs,hs,model,negative,num_walks,p,q,sampler,seed,stage,task,validation_edge_split_seed
+0.7892844314662426,0.7490373949390228,lastfm_asia,1,0,node2vec_link_tuning,5,2,0.25,0.25,rejection_v2,0,n2v_tuning_validation,link_prediction,700
+0.7911057981061222,0.7585291030042691,lastfm_asia,1,0,node2vec_link_tuning,5,2,0.25,1.0,rejection_v2,0,n2v_tuning_validation,link_prediction,700
+
+CSV_HEAD=lastfm_asia_stage_timings.csv
+dataset,model,peak_rss_gb,stage,wall_seconds,epochs,hs,negative,num_walks,p,q,word2vec_workers
+lastfm_asia,dataset,0.17487716674804688,cache_only_graph_load,0.10842340000090189,,,,,,,
+lastfm_asia,deepwalk_original,0.5431976318359375,walks,3.6668034000031184,1,1,0,2,,,
+
+TINY_OUTPUT=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_fa0a9b2c30e84135
+CSV_HEAD=lastfm_asia_block.csv
+dataset,stage,objective,model,sampler,p,q,hs,negative,num_walks,epochs,seed,ratio,micro_f1_mean,macro_f1_mean,micro_f1_std,macro_f1_std,auc,ap,task,validation_splits,micro_f1_mean_over_splits,micro_f1_std_over_splits,macro_f1_mean_over_splits,macro_f1_std_over_splits,validation_edge_split_seed,selection,nmi,ari
+lastfm_asia,objective_node_classification,deepwalk_original,deepwalk_original,standardwalk_v1,,,1,0,2,1,0,0.1,0.3493150684931507,0.1390912420187257,0.0,0.0,,,,,,,,,,,,
+lastfm_asia,objective_node_classification,deepwalk_original,deepwalk_original,standardwalk_v1,,,1,0,2,1,0,0.5,0.39769150052465896,0.23988224022847973,0.0,0.0,,,,,,,,,,,,
+
+CSV_HEAD=lastfm_asia_classification_tuning_summary.csv
+p,q,dataset,task,seeds,num_walks,epochs,hs,negative,sampler,validation_splits_per_embedding_seed,micro_f1_mean_over_splits_mean_across_seeds,micro_f1_mean_over_splits_std_across_seeds,macro_f1_mean_over_splits_mean_across_seeds,macro_f1_mean_over_splits_std_across_seeds
+0.25,0.25,lastfm_asia,node_classification,1,2,1,0,5,rejection_v2,1,0.20225603357817418,0.0,0.027887991069851657,0.0
+0.25,1.0,lastfm_asia,node_classification,1,2,1,0,5,rejection_v2,1,0.19779643231899266,0.0,0.023856264240644978,0.0
+
+CSV_HEAD=lastfm_asia_classification_tuning.csv
+dataset,stage,task,model,p,q,seed,validation_splits,micro_f1_mean_over_splits,micro_f1_std_over_splits,macro_f1_mean_over_splits,macro_f1_std_over_splits,sampler,hs,negative,num_walks,epochs
+lastfm_asia,n2v_tuning_validation,node_classification,node2vec_tuning,0.25,0.25,0,1,0.20225603357817418,0.0,0.027887991069851657,0.0,rejection_v2,0,5,2,1
+lastfm_asia,n2v_tuning_validation,node_classification,node2vec_tuning,0.25,1.0,0,1,0.19779643231899266,0.0,0.023856264240644978,0.0,rejection_v2,0,5,2,1
+
+CSV_HEAD=lastfm_asia_link_tuning_summary.csv
+p,q,dataset,task,seeds,num_walks,epochs,hs,negative,sampler,auc_mean_across_seeds,auc_std_across_seeds,ap_mean_across_seeds,ap_std_across_seeds
+0.25,0.25,lastfm_asia,link_prediction,1,2,1,0,5,rejection_v2,0.7576179916086984,0.0,0.7911758451725658,0.0
+0.25,1.0,lastfm_asia,link_prediction,1,2,1,0,5,rejection_v2,0.7651716888668044,0.0,0.7976623241699787,0.0
+
+CSV_HEAD=lastfm_asia_link_tuning.csv
+dataset,stage,task,model,p,q,seed,validation_edge_split_seed,sampler,hs,negative,num_walks,epochs,auc,ap
+lastfm_asia,n2v_tuning_validation,link_prediction,node2vec_link_tuning,0.25,0.25,0,700,rejection_v2,0,5,2,1,0.7576179916086984,0.7911758451725658
+lastfm_asia,n2v_tuning_validation,link_prediction,node2vec_link_tuning,0.25,1.0,0,700,rejection_v2,0,5,2,1,0.7651716888668044,0.7976623241699787
+
+CSV_HEAD=lastfm_asia_stage_timings.csv
+dataset,model,stage,wall_seconds,peak_rss_gb,p,q,hs,negative,num_walks,epochs,word2vec_workers
+lastfm_asia,dataset,cache_only_graph_load,0.09324860000924673,0.17548751831054688,,,,,,,
+lastfm_asia,deepwalk_original,walks,3.8233642000122927,0.5377159118652344,,,1,0,2,1,
+
+PLAN_SUMMARY:
+dataset=lastfm_asia jobs=120 sample=deepwalk_original hs=1 negative=0 nw=20 epochs=5 output=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\lastfm_asia_deepwalk_original_samplerstandardwalk_v1_pna_qna_hs1_negative0_num_walks20_epochs5_seed0_taskfull_cfg391d58689efcea74.npz exists=False
+dataset=facebook jobs=120 sample=deepwalk_original hs=1 negative=0 nw=20 epochs=5 output=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\facebook_deepwalk_original_samplerstandardwalk_v1_pna_qna_hs1_negative0_num_walks20_epochs5_seed0_taskfull_cfgbbf66f138212a354.npz exists=False
+dataset=pyg_blogcatalog jobs=120 sample=deepwalk_original hs=1 negative=0 nw=20 epochs=5 output=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\embeddings\pyg_blogcatalog_deepwalk_original_samplerstandardwalk_v1_pna_qna_hs1_negative0_num_walks20_epochs5_seed0_taskfull_cfg0470caa273afb012.npz exists=False
+
+LOG_EVIDENCE=groups23_tiny_c_partc_20261129_cfg8bc2cef021c1dd2f.log
+2026-11-29 12:51:21,287 INFO DATASET_BLOCK_COMPLETE dataset=lastfm_asia csv=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_block.csv tuning_class=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_classification_tuning_summary.csv tuning_link=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_link_tuning_summary.csv timings=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_stage_timings.csv
+2026-11-29 12:51:36,292 INFO RUN_COMPLETE run_id=tiny_c_partc_20261129 output=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f
+2026-11-29 12:51:37,971 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_original_seed0
+2026-11-29 12:51:37,971 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_unified_seed0
+2026-11-29 12:51:37,971 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q0p25_seed0
+2026-11-29 12:51:37,971 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q1p0_seed0
+2026-11-29 12:51:37,971 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q0p25_seed0
+2026-11-29 12:51:37,971 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q1p0_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_original_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_unified_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q0p25_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q1p0_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q0p25_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q1p0_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p0p25_q0p25_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p0p25_q1p0_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p1p0_q0p25_seed0
+2026-11-29 12:52:05,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p1p0_q1p0_seed0
+2026-11-29 12:52:05,248 INFO RESUME skip_completed dataset=lastfm_asia step=final_classification_p0p25_q1p0_seed0
+2026-11-29 12:52:05,248 INFO RESUME skip_completed dataset=lastfm_asia step=final_link_prediction_p1p0_q1p0_seed0
+2026-11-29 12:52:05,265 INFO DATASET_BLOCK_COMPLETE dataset=lastfm_asia csv=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_block.csv tuning_class=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_classification_tuning_summary.csv tuning_link=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_link_tuning_summary.csv timings=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_stage_timings.csv
+2026-11-29 12:52:20,499 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_original_seed0
+2026-11-29 12:52:20,499 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_unified_seed0
+2026-11-29 12:52:20,499 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q0p25_seed0
+2026-11-29 12:52:20,499 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q1p0_seed0
+2026-11-29 12:52:20,499 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q0p25_seed0
+2026-11-29 12:52:20,499 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q1p0_seed0
+2026-11-29 12:52:20,519 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p0p25_q0p25_seed0
+2026-11-29 12:52:20,519 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p0p25_q1p0_seed0
+2026-11-29 12:52:20,519 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p1p0_q0p25_seed0
+2026-11-29 12:52:20,519 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p1p0_q1p0_seed0
+2026-11-29 12:52:20,527 INFO RESUME skip_completed dataset=lastfm_asia step=final_classification_p0p25_q1p0_seed0
+2026-11-29 12:52:20,527 INFO RESUME skip_completed dataset=lastfm_asia step=final_link_prediction_p1p0_q1p0_seed0
+2026-11-29 12:52:20,534 INFO DATASET_BLOCK_COMPLETE dataset=lastfm_asia csv=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_block.csv tuning_class=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_classification_tuning_summary.csv tuning_link=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_link_tuning_summary.csv timings=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_stage_timings.csv
+2026-11-29 12:52:20,534 INFO RUN_COMPLETE run_id=tiny_c_partc_20261129 output=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f
+2026-11-29 12:52:50,267 INFO RUN_COMPLETE run_id=tiny_c_partc_20261129 output=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f
+2026-11-29 12:53:44,227 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_original_seed0
+2026-11-29 12:53:44,227 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_unified_seed0
+2026-11-29 12:53:44,227 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q0p25_seed0
+2026-11-29 12:53:44,227 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q1p0_seed0
+2026-11-29 12:53:44,227 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q0p25_seed0
+2026-11-29 12:53:44,227 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q1p0_seed0
+2026-11-29 12:53:44,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p0p25_q0p25_seed0
+2026-11-29 12:53:44,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p0p25_q1p0_seed0
+2026-11-29 12:53:44,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p1p0_q0p25_seed0
+2026-11-29 12:53:44,232 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p1p0_q1p0_seed0
+2026-11-29 12:53:44,242 INFO RESUME skip_completed dataset=lastfm_asia step=final_classification_p0p25_q1p0_seed0
+2026-11-29 12:53:44,242 INFO RESUME skip_completed dataset=lastfm_asia step=final_link_prediction_p1p0_q1p0_seed0
+2026-11-29 12:53:44,256 INFO DATASET_BLOCK_COMPLETE dataset=lastfm_asia csv=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_block.csv tuning_class=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_classification_tuning_summary.csv tuning_link=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_link_tuning_summary.csv timings=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_stage_timings.csv
+2026-11-29 12:54:29,259 INFO RUN_COMPLETE run_id=tiny_c_partc_20261129 output=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f
+2026-11-29 12:55:26,413 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_original_seed0
+2026-11-29 12:55:26,413 INFO RESUME skip_completed dataset=lastfm_asia step=objective_deepwalk_unified_seed0
+2026-11-29 12:55:26,413 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q0p25_seed0
+2026-11-29 12:55:26,413 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p0p25_q1p0_seed0
+2026-11-29 12:55:26,413 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q0p25_seed0
+2026-11-29 12:55:26,413 INFO RESUME skip_completed dataset=lastfm_asia step=tune_class_p1p0_q1p0_seed0
+2026-11-29 12:55:26,421 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p0p25_q0p25_seed0
+2026-11-29 12:55:26,421 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p0p25_q1p0_seed0
+2026-11-29 12:55:26,421 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p1p0_q0p25_seed0
+2026-11-29 12:55:26,421 INFO RESUME skip_completed dataset=lastfm_asia step=tune_link_p1p0_q1p0_seed0
+2026-11-29 12:55:26,429 INFO RESUME skip_completed dataset=lastfm_asia step=final_classification_p0p25_q1p0_seed0
+2026-11-29 12:55:26,429 INFO RESUME skip_completed dataset=lastfm_asia step=final_link_prediction_p1p0_q1p0_seed0
+2026-11-29 12:55:26,443 INFO DATASET_BLOCK_COMPLETE dataset=lastfm_asia csv=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_block.csv tuning_class=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_classification_tuning_summary.csv tuning_link=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_link_tuning_summary.csv timings=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f\lastfm_asia_stage_timings.csv
+2026-11-29 12:55:26,443 INFO RUN_COMPLETE run_id=tiny_c_partc_20261129 output=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_8bc2cef021c1dd2f
+LOG_EVIDENCE=groups23_tiny_c_partc_20261129_cfgfa0a9b2c30e84135.log
+2026-11-29 12:55:36,956 INFO CONFIG_CHANGED new_fingerprint=fa0a9b2c30e84135 previous_fingerprints=['8bc2cef021c1dd2f']; separate output/cache namespace and retraining required
+2026-11-29 12:55:54,784 INFO DATASET_BLOCK_COMPLETE dataset=lastfm_asia csv=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_fa0a9b2c30e84135\lastfm_asia_block.csv tuning_class=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_fa0a9b2c30e84135\lastfm_asia_classification_tuning_summary.csv tuning_link=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_fa0a9b2c30e84135\lastfm_asia_link_tuning_summary.csv timings=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_fa0a9b2c30e84135\lastfm_asia_stage_timings.csv
+2026-11-29 12:55:54,784 INFO RUN_COMPLETE run_id=tiny_c_partc_20261129 output=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\groups23_tiny_c_partc_20261129\config_fa0a9b2c30e84135
+LOG_EVIDENCE=groups23_smoke_finalverify_20261129_cfgc94eea9a08afbdf2.log
+2026-11-29 13:04:16,066 INFO SMOKE_TINY_FIT_COMPLETED dataset=lastfm_asia sampler=rejection_v2 num_walks=1 epochs=1 hs=0 negative=1
+2026-11-29 13:04:16,066 INFO SMOKE_COMPLETED elapsed_seconds=0.440 maximum_seconds=60 exited_after_work=true no_real_block_started=true

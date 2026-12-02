@@ -1,0 +1,85 @@
+Observed local Musae graph statistics; cache-only; undirected, self-loops removed; integer single-label targets
+Dataset | Nodes | Undirected edges | Classes
+---|---:|---:|---:
+lastfm_asia | 7624 | 27806 | 18
+facebook | 22470 | 170823 | 4
+
+Node classification: DeepWalk and Node2Vec, num_walks=20, epochs=5, 3 embedding seeds, 10 splits per seed. Mean ± std are across embedding seeds; mean split std is separate. Node2Vec uses rejection sampling.
+Dataset | Model | Ratio | Micro-F1 mean ± seed std (mean split std) | Macro-F1 mean ± seed std (mean split std)
+---|---|---:|---:|---:
+lastfm_asia | deepwalk | 10% | 0.834145 ± 0.000919 (0.005430) | 0.748253 ± 0.001286 (0.011541)
+lastfm_asia | deepwalk | 20% | 0.844246 ± 0.001055 (0.003338) | 0.765761 ± 0.000823 (0.006634)
+lastfm_asia | deepwalk | 30% | 0.852907 ± 0.000917 (0.002820) | 0.778251 ± 0.000549 (0.004703)
+lastfm_asia | deepwalk | 40% | 0.858266 ± 0.000969 (0.003184) | 0.784470 ± 0.001749 (0.005845)
+lastfm_asia | deepwalk | 50% | 0.863186 ± 0.001738 (0.004879) | 0.791018 ± 0.001129 (0.007775)
+lastfm_asia | deepwalk | 60% | 0.865650 ± 0.001386 (0.004731) | 0.794057 ± 0.000600 (0.008528)
+lastfm_asia | deepwalk | 70% | 0.869522 ± 0.001538 (0.005535) | 0.798415 ± 0.001308 (0.010099)
+lastfm_asia | deepwalk | 80% | 0.870732 ± 0.000536 (0.005773) | 0.797963 ± 0.000490 (0.011943)
+lastfm_asia | deepwalk | 90% | 0.870730 ± 0.001820 (0.011938) | 0.801086 ± 0.000999 (0.021067)
+lastfm_asia | node2vec | 10% | 0.830924 ± 0.001188 (0.004564) | 0.734112 ± 0.001564 (0.016619)
+lastfm_asia | node2vec | 20% | 0.839656 ± 0.000145 (0.002439) | 0.757432 ± 0.000861 (0.008720)
+lastfm_asia | node2vec | 30% | 0.846730 ± 0.000225 (0.003162) | 0.771700 ± 0.000293 (0.004485)
+lastfm_asia | node2vec | 40% | 0.852947 ± 0.000236 (0.004216) | 0.779488 ± 0.000293 (0.007125)
+lastfm_asia | node2vec | 50% | 0.858351 ± 0.000264 (0.004826) | 0.785911 ± 0.000528 (0.008656)
+lastfm_asia | node2vec | 60% | 0.860153 ± 0.000664 (0.004376) | 0.788535 ± 0.000995 (0.008263)
+lastfm_asia | node2vec | 70% | 0.862529 ± 0.000560 (0.006153) | 0.791650 ± 0.001265 (0.009846)
+lastfm_asia | node2vec | 80% | 0.863257 ± 0.000994 (0.007327) | 0.789978 ± 0.000791 (0.012117)
+lastfm_asia | node2vec | 90% | 0.861643 ± 0.001154 (0.012779) | 0.791990 ± 0.003162 (0.027555)
+facebook | deepwalk | 10% | 0.883819 ± 0.001311 (0.002569) | 0.873281 ± 0.001818 (0.003049)
+facebook | deepwalk | 20% | 0.895818 ± 0.001308 (0.001605) | 0.886739 ± 0.001668 (0.001891)
+facebook | deepwalk | 30% | 0.900212 ± 0.000954 (0.001542) | 0.891419 ± 0.001199 (0.001713)
+facebook | deepwalk | 40% | 0.902376 ± 0.000691 (0.001765) | 0.893764 ± 0.000888 (0.001957)
+facebook | deepwalk | 50% | 0.903430 ± 0.000835 (0.002347) | 0.894987 ± 0.001044 (0.002538)
+facebook | deepwalk | 60% | 0.904354 ± 0.000934 (0.002587) | 0.896189 ± 0.001068 (0.002821)
+facebook | deepwalk | 70% | 0.904900 ± 0.000546 (0.003406) | 0.896835 ± 0.000644 (0.003717)
+facebook | deepwalk | 80% | 0.904688 ± 0.000333 (0.004283) | 0.896759 ± 0.000344 (0.004514)
+facebook | deepwalk | 90% | 0.906349 ± 0.001284 (0.006333) | 0.898048 ± 0.001427 (0.007546)
+facebook | node2vec | 10% | 0.868861 ± 0.002341 (0.002391) | 0.857217 ± 0.002941 (0.002505)
+facebook | node2vec | 20% | 0.880153 ± 0.003030 (0.002174) | 0.869525 ± 0.003642 (0.002330)
+facebook | node2vec | 30% | 0.885049 ± 0.002828 (0.001930) | 0.874900 ± 0.003482 (0.002093)
+facebook | node2vec | 40% | 0.887245 ± 0.002762 (0.001901) | 0.877398 ± 0.003436 (0.002130)
+facebook | node2vec | 50% | 0.887601 ± 0.002621 (0.002423) | 0.877904 ± 0.003310 (0.002621)
+facebook | node2vec | 60% | 0.888459 ± 0.002484 (0.002679) | 0.879008 ± 0.003256 (0.002939)
+facebook | node2vec | 70% | 0.888787 ± 0.002841 (0.003275) | 0.879473 ± 0.003656 (0.003416)
+facebook | node2vec | 80% | 0.888184 ± 0.002943 (0.004014) | 0.879065 ± 0.003629 (0.004246)
+facebook | node2vec | 90% | 0.890165 ± 0.003562 (0.007280) | 0.880523 ± 0.004596 (0.007972)
+
+Node2Vec tuning: num_walks=10, epochs=1, validation train ratio=80%, validation seed=71; test data unused. Grid p,q ∈ {1,4}.
+Dataset | p | q | Micro-F1 | Macro-F1
+---|---:|---:|---:|---:
+lastfm_asia | 1.0 | 1.0 | 0.868197 | 0.792039
+lastfm_asia | 1.0 | 4.0 | 0.868197 | 0.787906
+lastfm_asia | 4.0 | 1.0 | 0.869508 | 0.785196
+lastfm_asia | 4.0 | 4.0 | 0.863607 | 0.783568
+facebook | 1.0 | 1.0 | 0.902537 | 0.895100
+facebook | 1.0 | 4.0 | 0.893413 | 0.884967
+facebook | 4.0 | 1.0 | 0.900089 | 0.892960
+facebook | 4.0 | 4.0 | 0.892078 | 0.884075
+
+Link prediction: num_walks=20, epochs=5; test edges removed before retraining; 10% edges held out, equal non-edges; mean ± std over 3 seeds.
+Dataset | Model | AUC | AP
+---|---|---:|---:
+lastfm_asia | deepwalk | 0.890675 ± 0.001520 | 0.898982 ± 0.002305
+lastfm_asia | node2vec | 0.901851 ± 0.007753 | 0.918471 ± 0.005856
+facebook | deepwalk | 0.935612 ± 0.001968 | 0.933964 ± 0.002054
+facebook | node2vec | 0.967605 ± 0.002824 | 0.971239 ± 0.002343
+
+Community detection: num_walks=20, epochs=5; K-Means k=class count; mean ± std over 3 seeds.
+Dataset | Model | k | NMI | ARI
+---|---|---:|---:|---:
+lastfm_asia | deepwalk | 18 | 0.648069 ± 0.017931 | 0.598283 ± 0.063432
+lastfm_asia | node2vec | 18 | 0.607290 ± 0.009023 | 0.490161 ± 0.025554
+facebook | deepwalk | 4 | 0.277482 ± 0.069254 | 0.247381 ± 0.090354
+facebook | node2vec | 4 | 0.308520 ± 0.003399 | 0.290188 ± 0.003363
+
+GraphSAGE baseline on pyg_blogcatalog: semi-supervised full-batch, epochs=5, num_walks=n/a, 3 seeds. DeepWalk/Node2Vec references use num_walks=20, epochs=5, 3 saved embedding seeds; 10 node-classification splits per embedding seed.
+Model | Train ratio | Micro-F1 mean ± seed std | Macro-F1 mean ± seed std
+---|---:|---:|---:
+deepwalk | 50% | 0.672543 ± 0.003040 | 0.666613 ± 0.002816
+deepwalk | 90% | 0.690513 ± 0.003456 | 0.684533 ± 0.003234
+node2vec | 50% | 0.665396 ± 0.001832 | 0.660800 ± 0.002107
+node2vec | 90% | 0.687179 ± 0.001269 | 0.681676 ± 0.001474
+graphsage_semi_supervised | 50% | 0.913266 ± 0.005410 | 0.911093 ± 0.006098
+graphsage_semi_supervised | 90% | 0.903846 ± 0.025270 | 0.904219 ± 0.024011
+
+Stage timings and peak process-tree RSS are recorded in musae_graphsage_stage_times_peak_rss.csv; these are measured values, not projections.

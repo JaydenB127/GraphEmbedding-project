@@ -1,0 +1,3 @@
+dataset,model,sampler,num_walks,epochs,auc_mean,auc_std,ap_mean,ap_std
+pyg_blogcatalog,deepwalk,standard,20,5,0.7562303333333333,0.0035426670116672928,0.760488,0.0031310841572848268
+pyg_blogcatalog,node2vec,rejection_sampling,20,5,0.7673993333333334,0.0030769844906264067,0.7726419999999999,0.002798293408490266

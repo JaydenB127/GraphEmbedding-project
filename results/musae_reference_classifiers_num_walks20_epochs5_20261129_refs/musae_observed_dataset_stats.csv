@@ -1,0 +1,3 @@
+dataset,nodes,edges,classes,connected_components,self_loops
+lastfm_asia,7624,27806,18,1,0
+facebook,22470,170823,4,1,0

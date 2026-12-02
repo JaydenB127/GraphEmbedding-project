@@ -1,0 +1,2 @@
+LOCK_REFUSED Another groups23 runner is active: pid=12100 run_id=lock_release_verify_20261129 lock=C:\Users\MODERN 14\Downloads\BIGDATA\GraphEmbedding-master\GraphEmbedding-master\results\.groups23.lock
+SECOND_RUNNER_EXIT=2

@@ -1,0 +1,71 @@
+Tuning: Node2Vec rejection_sampling; pyg_blogcatalog; num_walks=10; epochs=1; validation 80/20 split seed=71; test data unused
+p | q | Micro-F1 | Macro-F1
+---:|---:|---:|---:
+0.25 | 0.25 | 0.686538 | 0.671843
+0.25 | 1.0 | 0.699038 | 0.684445
+0.25 | 4.0 | 0.718269 | 0.703763
+1.0 | 0.25 | 0.689423 | 0.673215
+1.0 | 1.0 | 0.699038 | 0.684657
+1.0 | 4.0 | 0.724038 | 0.708562
+4.0 | 0.25 | 0.694231 | 0.678047
+4.0 | 1.0 | 0.702885 | 0.687408
+4.0 | 4.0 | 0.729808 | 0.713905
+Selected p=4.0, q=4.0 on validation only.
+
+Link prediction: pyg_blogcatalog; num_walks=20; epochs=5; Node2Vec sampler=rejection_sampling; per-seed embeddings retrained after removing that seed's 10% test edges; equal non-edges; Hadamard + Logistic Regression.
+Model | AUC mean ± std | AP mean ± std
+---|---:|---:
+deepwalk | 0.756230 ± 0.003543 | 0.760488 ± 0.003131
+node2vec | 0.767399 ± 0.003077 | 0.772642 ± 0.002798
+
+Community detection: pyg_blogcatalog; num_walks=20; epochs=5; Node2Vec sampler=rejection_sampling; K-Means k=6; 3 seeds.
+Model | NMI mean ± std | ARI mean ± std
+---|---:|---:
+deepwalk | 0.187313 ± 0.018808 | 0.100618 ± 0.017173
+node2vec | 0.220961 ± 0.024846 | 0.117456 ± 0.017995
+
+Stage times: MEASURED vs PROJECTED
+3x3 validation grid | alias preprocessing | measured=3.592 s | projected=2.79 s | peak RSS=0.979 GB
+3x3 validation grid | walk generation | measured=137.129 s | projected=158.049 s | peak RSS=1.078 GB
+3x3 validation grid | Word2Vec training | measured=71.09800000000001 s | projected=64.863 s | peak RSS=1.048 GB
+3x3 validation grid | graph load once | measured=7.432 s | projected=9.768 s | peak RSS=0.606 GB
+completed downstream | node2vec FINAL full_graph seed=0 p=4.0 q=4.0 alias_preprocessing p=4.0 q=4.0 | measured=0.456 s | projected=not projected s | peak RSS=0.726 GB
+completed downstream | node2vec FINAL full_graph seed=0 p=4.0 q=4.0 walk_generation | measured=41.912 s | projected=not projected s | peak RSS=0.841 GB
+completed downstream | node2vec FINAL full_graph seed=0 p=4.0 q=4.0 word2vec_training | measured=79.044 s | projected=not projected s | peak RSS=0.842 GB
+completed downstream | deepwalk link_prediction masked_graph seed=0 walk_generation | measured=3.047 s | projected=not projected s | peak RSS=0.876 GB
+completed downstream | deepwalk link_prediction masked_graph seed=0 word2vec_training | measured=182.997 s | projected=not projected s | peak RSS=0.887 GB
+completed downstream | link_prediction split_and_logistic_regression seed=0 test_edges_removed=10pct | measured=191.218 s | projected=not projected s | peak RSS=0.887 GB
+completed downstream | deepwalk link_prediction masked_graph seed=1 walk_generation | measured=4.108 s | projected=not projected s | peak RSS=0.916 GB
+completed downstream | deepwalk link_prediction masked_graph seed=1 word2vec_training | measured=166.52 s | projected=not projected s | peak RSS=0.92 GB
+completed downstream | link_prediction split_and_logistic_regression seed=1 test_edges_removed=10pct | measured=175.577 s | projected=not projected s | peak RSS=0.92 GB
+completed downstream | deepwalk link_prediction masked_graph seed=2 walk_generation | measured=3.924 s | projected=not projected s | peak RSS=0.9 GB
+completed downstream | deepwalk link_prediction masked_graph seed=2 word2vec_training | measured=157.56 s | projected=not projected s | peak RSS=0.907 GB
+completed downstream | link_prediction split_and_logistic_regression seed=2 test_edges_removed=10pct | measured=165.675 s | projected=not projected s | peak RSS=0.907 GB
+completed downstream | node2vec link_prediction masked_graph seed=0 alias_preprocessing p=4.0 q=4.0 | measured=0.338 s | projected=not projected s | peak RSS=0.728 GB
+completed downstream | node2vec link_prediction masked_graph seed=0 walk_generation | measured=36.625 s | projected=not projected s | peak RSS=0.919 GB
+completed downstream | node2vec link_prediction masked_graph seed=0 word2vec_training | measured=67.044 s | projected=not projected s | peak RSS=0.921 GB
+completed downstream | link_prediction split_and_logistic_regression seed=0 test_edges_removed=10pct | measured=107.852 s | projected=not projected s | peak RSS=0.96 GB
+completed downstream | node2vec link_prediction masked_graph seed=1 alias_preprocessing p=4.0 q=4.0 | measured=0.341 s | projected=not projected s | peak RSS=0.792 GB
+completed downstream | node2vec link_prediction masked_graph seed=1 walk_generation | measured=28.53 s | projected=not projected s | peak RSS=0.914 GB
+completed downstream | node2vec link_prediction masked_graph seed=1 word2vec_training | measured=65.76 s | projected=not projected s | peak RSS=0.917 GB
+completed downstream | link_prediction split_and_logistic_regression seed=1 test_edges_removed=10pct | measured=98.162 s | projected=not projected s | peak RSS=0.967 GB
+completed downstream | node2vec link_prediction masked_graph seed=2 alias_preprocessing p=4.0 q=4.0 | measured=0.299 s | projected=not projected s | peak RSS=0.802 GB
+completed downstream | node2vec link_prediction masked_graph seed=2 walk_generation | measured=28.855 s | projected=not projected s | peak RSS=0.927 GB
+completed downstream | node2vec link_prediction masked_graph seed=2 word2vec_training | measured=61.802 s | projected=not projected s | peak RSS=0.93 GB
+completed downstream | link_prediction split_and_logistic_regression seed=2 test_edges_removed=10pct | measured=94.679 s | projected=not projected s | peak RSS=0.973 GB
+completed downstream | community_embedding_load seed=0 | measured=0.033 s | projected=not projected s | peak RSS=0.805 GB
+completed downstream | community_kmeans_k6 seed=0 | measured=0.338 s | projected=not projected s | peak RSS=0.819 GB
+completed downstream | community_kmeans_k6 seed=0 | measured=0.289 s | projected=not projected s | peak RSS=0.82 GB
+completed downstream | community_embedding_load seed=1 | measured=0.021 s | projected=not projected s | peak RSS=0.781 GB
+completed downstream | community_kmeans_k6 seed=1 | measured=0.241 s | projected=not projected s | peak RSS=0.791 GB
+completed downstream | node2vec community full_graph seed=1 p=4.0 q=4.0 alias_preprocessing p=4.0 q=4.0 | measured=0.384 s | projected=not projected s | peak RSS=0.779 GB
+completed downstream | node2vec community full_graph seed=1 p=4.0 q=4.0 walk_generation | measured=28.941 s | projected=not projected s | peak RSS=0.9 GB
+completed downstream | node2vec community full_graph seed=1 p=4.0 q=4.0 word2vec_training | measured=61.117 s | projected=not projected s | peak RSS=0.903 GB
+completed downstream | community_kmeans_k6 seed=1 | measured=0.272 s | projected=not projected s | peak RSS=0.808 GB
+completed downstream | community_embedding_load seed=2 | measured=0.021 s | projected=not projected s | peak RSS=0.798 GB
+completed downstream | community_kmeans_k6 seed=2 | measured=0.235 s | projected=not projected s | peak RSS=0.808 GB
+completed downstream | node2vec community full_graph seed=2 p=4.0 q=4.0 alias_preprocessing p=4.0 q=4.0 | measured=0.364 s | projected=not projected s | peak RSS=0.796 GB
+completed downstream | node2vec community full_graph seed=2 p=4.0 q=4.0 walk_generation | measured=28.463 s | projected=not projected s | peak RSS=0.911 GB
+completed downstream | node2vec community full_graph seed=2 p=4.0 q=4.0 word2vec_training | measured=59.316 s | projected=not projected s | peak RSS=0.912 GB
+completed downstream | community_kmeans_k6 seed=2 | measured=0.249 s | projected=not projected s | peak RSS=0.819 GB
+Pilot projected 9-config grid: 235.470s; actual measured tuning stage total: 219.251s.

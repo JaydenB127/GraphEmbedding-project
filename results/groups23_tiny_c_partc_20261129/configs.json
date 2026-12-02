@@ -1,0 +1,82 @@
+[
+  {
+    "fingerprint": "8bc2cef021c1dd2f",
+    "profile": {
+      "datasets": [
+        "lastfm_asia"
+      ],
+      "grid": [
+        0.25,
+        1.0
+      ],
+      "main": {
+        "dim": 8,
+        "epochs": 1,
+        "num_walks": 2,
+        "walk_length": 10,
+        "window": 5
+      },
+      "ratios": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "seeds": [
+        0
+      ],
+      "tiny": true,
+      "tuning": {
+        "dim": 8,
+        "epochs": 1,
+        "num_walks": 2,
+        "walk_length": 10,
+        "window": 5
+      },
+      "tuning_splits": [
+        101
+      ],
+      "walk_workers": 2,
+      "word2vec_workers": 4
+    }
+  },
+  {
+    "fingerprint": "fa0a9b2c30e84135",
+    "profile": {
+      "datasets": [
+        "lastfm_asia"
+      ],
+      "grid": [
+        0.25,
+        1.0
+      ],
+      "main": {
+        "dim": 12,
+        "epochs": 1,
+        "num_walks": 2,
+        "walk_length": 10,
+        "window": 5
+      },
+      "ratios": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "seeds": [
+        0
+      ],
+      "tiny": true,
+      "tuning": {
+        "dim": 12,
+        "epochs": 1,
+        "num_walks": 2,
+        "walk_length": 10,
+        "window": 5
+      },
+      "tuning_splits": [
+        101
+      ],
+      "walk_workers": 2,
+      "word2vec_workers": 4
+    }
+  }
+]
